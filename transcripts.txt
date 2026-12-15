@@ -1,0 +1,26 @@
+dictation_fixture.wav
+  Baseline    warm batch ms [288, 287, 275, 273, 266]    median 275
+  Baseline    preview ms [261]
+  CPU decoder    warm batch ms [276, 270, 266, 267, 265]    median 267
+  CPU decoder    preview ms [262]
+  Batch, preview and final text and word counts identical where reported: True
+  Baseline final 3 words Hello Fluid Voice
+  CPU decoder final 3 words Hello Fluid Voice
+
+onboarding_welcome.m4a
+  Baseline    warm batch ms [615, 579, 585, 575, 583]    median 583
+  Baseline    preview ms [261, 290, 288, 292, 283]
+  CPU decoder    warm batch ms [564, 564, 555, 552, 546]    median 555
+  CPU decoder    preview ms [250, 267, 271, 296, 278]
+  Batch, preview and final text and word counts identical where reported: True
+  Baseline final 0 words
+  CPU decoder final 0 words
+
+jfk.wav
+  Baseline    warm batch ms [381, 600, 457, 551, 360]    median 457
+  Baseline    preview ms [258, 274, 346, 282, 323, 285, 311, 312, 335, 581, 439]
+  CPU decoder    warm batch ms [330, 321, 323, 319, 317]    median 321
+  CPU decoder    preview ms [251, 262, 261, 268, 269, 273, 287, 287, 300, 328, 318]
+  Batch, preview and final text and word counts identical where reported: True
+  Baseline final 22 words And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+  CPU decoder final 22 words And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.

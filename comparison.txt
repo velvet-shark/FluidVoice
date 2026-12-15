@@ -1,0 +1,88 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4 Max
+Test gpu 120
+mode cpuAndGPU baseline 3419
+step 1 IOSurface 3433
+step 40 IOSurface 3506
+step 80 IOSurface 3546
+step 120 IOSurface 3586
+model still loaded 3588
+after releasing model and draining pool 3615
+after process exit IOSurface = 3494
+Test cpu 120
+mode cpuOnly baseline 3494
+step 1 IOSurface 3524
+step 40 IOSurface 3538
+step 80 IOSurface 3538
+step 120 IOSurface 3538
+model still loaded 3536
+after releasing model and draining pool 3576
+after process exit IOSurface = 3576
+Test gpu 120
+mode cpuAndGPU baseline 3576
+step 1 IOSurface 3633
+step 40 IOSurface 3672
+step 80 IOSurface 3712
+step 120 IOSurface 3752
+model still loaded 3752
+after releasing model and draining pool 3738
+after process exit IOSurface = 3617
+Test cpu 120
+mode cpuOnly baseline 3617
+step 1 IOSurface 3620
+step 40 IOSurface 3620
+step 80 IOSurface 3620
+step 120 IOSurface 3620
+model still loaded 3620
+after releasing model and draining pool 3668
+after process exit IOSurface = 3668
+Test gpu 240
+mode cpuAndGPU baseline 3668
+step 1 IOSurface 3681
+step 40 IOSurface 3743
+step 80 IOSurface 3813
+step 120 IOSurface 3853
+step 160 IOSurface 3893
+step 200 IOSurface 3933
+step 240 IOSurface 3973
+model still loaded 4030
+after releasing model and draining pool 4023
+after process exit IOSurface = 3782
+Test cpu 240
+mode cpuOnly baseline 3782
+step 1 IOSurface 3813
+step 40 IOSurface 3844
+step 80 IOSurface 3844
+step 120 IOSurface 3844
+step 160 IOSurface 3844
+step 200 IOSurface 3844
+step 240 IOSurface 3844
+model still loaded 3907
+after releasing model and draining pool 3916
+after process exit IOSurface = 3916
+Test gpu 240
+mode cpuAndGPU baseline 3916
+step 1 IOSurface 3927
+step 40 IOSurface 3966
+step 80 IOSurface 4006
+step 120 IOSurface 4046
+step 160 IOSurface 4086
+step 200 IOSurface 4126
+step 240 IOSurface 4166
+model still loaded 4166
+after releasing model and draining pool 4157
+after process exit IOSurface = 3916
+Test cpu 240
+mode cpuOnly baseline 3916
+step 1 IOSurface 3919
+step 40 IOSurface 3919
+step 80 IOSurface 3919
+step 120 IOSurface 3919
+step 160 IOSurface 3921
+step 200 IOSurface 3921
+step 240 IOSurface 3934
+model still loaded 3934
+after releasing model and draining pool 3952
+after process exit IOSurface = 3952
