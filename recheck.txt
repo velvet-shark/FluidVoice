@@ -1,0 +1,88 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4 Max
+Test gpu 120
+mode cpuAndGPU baseline 713
+step 1 IOSurface 684
+step 40 IOSurface 712
+step 80 IOSurface 752
+step 120 IOSurface 791
+model still loaded 786
+after releasing model and draining pool 775
+after process exit IOSurface = 658
+Test cpu 120
+mode cpuOnly baseline 658
+step 1 IOSurface 693
+step 40 IOSurface 705
+step 80 IOSurface 705
+step 120 IOSurface 704
+model still loaded 704
+after releasing model and draining pool 700
+after process exit IOSurface = 701
+Test gpu 120
+mode cpuAndGPU baseline 700
+step 1 IOSurface 706
+step 40 IOSurface 745
+step 80 IOSurface 788
+step 120 IOSurface 827
+model still loaded 824
+after releasing model and draining pool 800
+after process exit IOSurface = 638
+Test cpu 120
+mode cpuOnly baseline 638
+step 1 IOSurface 641
+step 40 IOSurface 658
+step 80 IOSurface 654
+step 120 IOSurface 655
+model still loaded 655
+after releasing model and draining pool 658
+after process exit IOSurface = 669
+Test gpu 240
+mode cpuAndGPU baseline 669
+step 1 IOSurface 677
+step 40 IOSurface 717
+step 80 IOSurface 758
+step 120 IOSurface 798
+step 160 IOSurface 840
+step 200 IOSurface 882
+step 240 IOSurface 922
+model still loaded 931
+after releasing model and draining pool 912
+after process exit IOSurface = 671
+Test cpu 240
+mode cpuOnly baseline 672
+step 1 IOSurface 675
+step 40 IOSurface 674
+step 80 IOSurface 674
+step 120 IOSurface 674
+step 160 IOSurface 674
+step 200 IOSurface 674
+step 240 IOSurface 674
+model still loaded 674
+after releasing model and draining pool 670
+after process exit IOSurface = 670
+Test gpu 240
+mode cpuAndGPU baseline 670
+step 1 IOSurface 682
+step 40 IOSurface 721
+step 80 IOSurface 761
+step 120 IOSurface 801
+step 160 IOSurface 847
+step 200 IOSurface 886
+step 240 IOSurface 921
+model still loaded 922
+after releasing model and draining pool 919
+after process exit IOSurface = 679
+Test cpu 240
+mode cpuOnly baseline 678
+step 1 IOSurface 682
+step 40 IOSurface 682
+step 80 IOSurface 681
+step 120 IOSurface 681
+step 160 IOSurface 681
+step 200 IOSurface 681
+step 240 IOSurface 681
+model still loaded 682
+after releasing model and draining pool 676
+after process exit IOSurface = 676

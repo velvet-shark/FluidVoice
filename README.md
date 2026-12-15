@@ -36,6 +36,8 @@ The default model directory is `~/Library/Application Support/FluidAudio/Models/
 
 [Full counter readings](comparison.txt) show how the count changed between model release plus a one-second wait and process exit. The counter covers the whole Mac, so unrelated processes can move it. Each GPU-enabled run dropped by 121 surfaces at 120 predictions and by 241 at 240 predictions. Both CPU-only repeats at each length showed zero drop at exit. This isolates a repeatable pattern without establishing which internal Core ML allocation is at fault.
 
+A [second run](recheck.txt) during Xcode testing showed more background movement. At 240 steps the drops were 241 and 240 with GPU execution and 0 and 0 with CPU only. At 120 steps the GPU drops were 117 and 162, while the CPU counts increased by 1 and 11. The exit samples are a noisy proxy for allocations, so read them together with the per-step samples.
+
 ## Compare actual transcription
 
 The Swift package pins [the FluidAudio revision](https://github.com/altic-dev/FluidAudio/commit/36b301ce3cb0052079e0d7c4f809713d4e7eb956) used by FluidVoice main at 493c30b. The tools use the installed model in the default directory. They call the transcription manager directly, outside the UI. The baseline uses manifest defaults. The workaround allows GPU execution for the encoder and timing heads and uses the CPU for the decoder group, which also includes cross-attention key/value projection.
